@@ -1,7 +1,7 @@
 ### Epic - Story - Task
 
-Epic : 
-Story :
+Epic :   
+Story :  
 Task :
 
 ### 완료조건
