@@ -3,8 +3,9 @@
 
 ### 의 목표 및 계획 🎯
 
-| [프로젝트 목표](https://github.com/boostcampwm-2021/iOS05/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C) | [백로그]() | [기획서]() | [주간 계획](https://github.com/boostcampwm-2021/iOS05/wiki/주간-일정) |
+| 📕 프로젝트 목표 | 📙 백로그 | 📗 기획서 | 📘 주간 계획 |
 | -------- | -------- | -------- | -------- |
+| [link](https://github.com/boostcampwm-2021/iOS05/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C) | [link]() | [link]() | [link](https://github.com/boostcampwm-2021/iOS05/wiki/주간-일정) |
 
 ### 의 팀내 약속 🤝
 
