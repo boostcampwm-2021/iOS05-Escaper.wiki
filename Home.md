@@ -16,11 +16,16 @@
 - [개발 환경](https://github.com/boostcampwm-2021/iOS05/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
 - [프로젝트 운영 규칙](https://github.com/boostcampwm-2021/iOS05/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9A%B4%EC%98%81-%EA%B7%9C%EC%B9%99)
 
-### 발표 자료 (매주 금요일)
+### 스프린트 회의록
 
-| Demo (wk1) | Demo (wk2)     | Demo (wk3)   | Demo (wk4) | 기술세미나 (wk4) | 네트워킹데이  |      
-|:----------:|:-------------:|:----------:|:-------------:|:----------:| :----------:|
-| [📺 Slides]()  |  [📺 Slides]() | [📺 Slides]() | [📺 Slides]() | [📺 Slides]() | [📺 Slides]() |     
+| week   |      회의      |  회고 |
+|----------|:-------------:|:------:|
+| 1주차   |      -     |  🤔 [retrospection #1]() |
+| 2주차 | 🏉 [sprint #1]()  | 🤔 [retrospection #2]()  | 
+| 3주차 | 🏉 [sprint #2]()  |  🤔 [retrospection #3]()  |
+| 4주차 | 🏉 [sprint #3]() | 🤔 [retrospection #4]()   |
+| 5주차 | 🏉 [sprint #4]() | 🤔 [retrospection #5]()   |
+| 6주차 | 🏉 [sprint #5]() | 🤔 [retrospection #6]()   |
 
 ### 데일리 스크럼 기록
 
@@ -31,16 +36,11 @@
 | 수요일 | [🍎 link]() | 수요일 |[🍊 link]()  | 수요일 | [🍋 link]()  | 수요일 | [🥑 link]()  |수요일 | [🍇 link]()  |
 | 목요일 | [🍎 link]() | 목요일 | [🍊 link]()  | 목요일 |  [🍋 link]() |  목요일 | [🥑 link]()    | 목요일 | [🍇 link]()    |
 
-### 스프린트 회의록
+### 발표 자료 (매주 금요일)
 
-| week   |      회의      |  회고 |
-|----------|:-------------:|:------:|
-| 1주차   |      -     |  🤔 [retrospection #1]() |
-| 2주차 | 🏉 [sprint #1]()  | 🤔 [retrospection #2]()  | 
-| 3주차 | 🏉 [sprint #2]()  |  🤔 [retrospection #3]()  |
-| 4주차 | 🏉 [sprint #3]() | 🤔 [retrospection #4]()   |
-| 5주차 | 🏉 [sprint #4]() | 🤔 [retrospection #5]()   |
-| 5주차 | 🏉 [sprint #4]() | 🤔 [retrospection #5]()   |
+| Demo (week2) | Demo (week3)     | Demo (week4)   | Demo (week5) | Demo (week6) | 네트워킹데이  |      
+|:----------:|:-------------:|:----------:|:-------------:|:----------:| :----------:|
+| [📺 Slides]()  |  [📺 Slides]() | [📺 Slides]() | [📺 Slides]() | [📺 Slides]() | [📺 Slides]() |     
 
 ### 부런클의 템플릿 목록 🖼
 
