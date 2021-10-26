@@ -25,22 +25,22 @@
 ### 데일리 스크럼 기록
 
 
-| Day #   |      Link      |  Day #    |      Link      |  Day #    |      Link      |   Day #    |      Link      |    Day #    |      Link      | 
+| Week2   |      Link      |  Week3    |      Link      |  Week4   |      Link      |   Week5  |      Link      |    Week6   |      Link      | 
 |:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|
-| Day 2 | [📕 link]() | Day 7 | [📙 link]() | Day 12 | [📘 link]()  | Day 17 | [📗 link]() | Day 17 | [📗 link]() |
-| Day 3 | [📕 link]() | Day 8 |[📙 link]()  | Day 13 | [📘 link]()  | Day 18 | [📗 link]()  |Day 18 | [📗 link]()  |
-| Day 4 | [📕 link]() | Day 9 | [📙 link]()  | Day 14 |  [📘 link]() |  Day 19 | [📗 link]()    | Day 19 | [📗 link]()    |
+| 화요일 | [🍎 link]() | 화요일 | [🍊 link]() | 화요일 | [🍋 link]()  | 화요일 | [🥑 link]() | 화요일 | [🍇 link]() |
+| 수요일 | [🍎 link]() | 수요일 |[🍊 link]()  | 수요일 | [🍋 link]()  | 수요일 | [🥑 link]()  |수요일 | [🍇 link]()  |
+| 목요일 | [🍎 link]() | 목요일 | [🍊 link]()  | 목요일 |  [🍋 link]() |  목요일 | [🥑 link]()    | 목요일 | [🍇 link]()    |
 
 ### 스프린트 회의록
 
 | week   |      회의      |  회고 |
 |----------|:-------------:|:------:|
 | 1주차   |      -     |  🤔 [retrospection #1]() |
-| 2주차 | 🏃🏻‍♂️ [sprint #1]()  | 🤔 [retrospection #2]()  | 
-| 3주차 | 🏃🏻‍♂️ [sprint #2]()  |  🤔 [retrospection #3]()  |
-| 4주차 | 🏃🏻‍♂️ [sprint #3]() | 🤔 [retrospection #4]()   |
-| 5주차 | 🏃🏻‍♂️ [sprint #4]() | 🤔 [retrospection #5]()   |
-| 5주차 | 🏃🏻‍♂️ [sprint #4]() | 🤔 [retrospection #5]()   |
+| 2주차 | 🏉 [sprint #1]()  | 🤔 [retrospection #2]()  | 
+| 3주차 | 🏉 [sprint #2]()  |  🤔 [retrospection #3]()  |
+| 4주차 | 🏉 [sprint #3]() | 🤔 [retrospection #4]()   |
+| 5주차 | 🏉 [sprint #4]() | 🤔 [retrospection #5]()   |
+| 5주차 | 🏉 [sprint #4]() | 🤔 [retrospection #5]()   |
 
 ### 부런클의 템플릿 목록 🖼
 
