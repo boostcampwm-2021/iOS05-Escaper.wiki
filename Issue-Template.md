@@ -1,6 +1,8 @@
-## Story
+### Epic - Story - Task
 
-스토리를 적어주세요.
+Epic : 
+Story :
+Task :
 
 ### 완료조건
 
