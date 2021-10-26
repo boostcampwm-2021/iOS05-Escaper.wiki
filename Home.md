@@ -27,12 +27,9 @@
 
 | Day #   |      Link      |  Day #    |      Link      |  Day #    |      Link      |   Day #    |      Link      |    Day #    |      Link      | 
 |:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|:----------:|:-------------:|
-| Day 1 | [📕 link]() |  Day 6 | [📙 link]() |  Day 11 | [📘 link]()  |  Day 16 | [📗 link]()  |  Day 16 | [📗 link]()  |
 | Day 2 | [📕 link]() | Day 7 | [📙 link]() | Day 12 | [📘 link]()  | Day 17 | [📗 link]() | Day 17 | [📗 link]() |
 | Day 3 | [📕 link]() | Day 8 |[📙 link]()  | Day 13 | [📘 link]()  | Day 18 | [📗 link]()  |Day 18 | [📗 link]()  |
 | Day 4 | [📕 link]() | Day 9 | [📙 link]()  | Day 14 |  [📘 link]() |  Day 19 | [📗 link]()    | Day 19 | [📗 link]()    |
-| Day 5 | [📕 link]() | Day 10 | [📙 link]()  | Day 15 | [📘 link]()   | Day 20 | [📗 link]()  |Day 20 | [📗 link]()  |
-| 2주차 주말 | [📕 link]()  | 3주차 주말 | [📙 link]()  | 4주차 주말 | 😵 Not Found | 5주차 주말 | [📗 link]()  |5주차 주말 | [📗 link]()  |
 
 ### 스프린트 회의록
 
