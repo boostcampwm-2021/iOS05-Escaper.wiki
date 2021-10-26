@@ -5,7 +5,7 @@
 
 [📕 프로젝트 목표](https://github.com/boostcampwm-2021/iOS05/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%ED%91%9C)  
 [📙 백로그](https://docs.google.com/spreadsheets/d/11YSwnABcexeRGl0Hy6XW9MvLQGS7nJGCxqvaDscWevY/edit?usp=sharing)  
-[📗 기획서]()
+[📗 기획서]()  
 [📘 주간 계획](https://github.com/boostcampwm-2021/iOS05/wiki/주간-일정)
 
 ### 팀내 약속 
