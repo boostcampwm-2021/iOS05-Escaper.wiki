@@ -1,6 +1,4 @@
-## PR Template
-
-issue number : 
+issue number : [#02](../issues/02)
 
 ### 작업 유형
 
@@ -15,7 +13,7 @@ issue number :
 
 ### 참고 자료
 
-[참고자료1]()
+[참고자료1]()  
 [참고자료2]()
 
 ### 체크리스트
