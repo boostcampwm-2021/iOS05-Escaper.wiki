@@ -26,7 +26,7 @@
 
 ### 부런클의 템플릿 목록 🖼
 
-- [풀리퀘스트 템플릿]() -> .github 안에 포함: 이슈에 기록
+- [풀리퀘스트 템플릿](https://github.com/boostcampwm-2021/iOS05/wiki/PR-Template) -> .github 안에 포함: 이슈에 기록
 - [이슈 템플릿]() -> .github 안에 포함: 이슈에 기록
 
 - [데일리 스크럼 및 회고 템플릿](https://github.com/boostcampwm-2021/iOS05/wiki/daily-scrum-template)
