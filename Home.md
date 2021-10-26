@@ -45,5 +45,5 @@
 | -------- | -------- | -------- | -------- | -------- |
 | [link](https://github.com/boostcampwm-2021/iOS05/wiki/PR-Template) | [link](https://github.com/boostcampwm-2021/iOS05/wiki/Issue-Template) | [link](https://github.com/boostcampwm-2021/iOS05/wiki/daily-scrum-template) | [link](https://github.com/boostcampwm-2021/iOS05/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%8A%B8%EB%A6%B0%ED%8A%B8-%EC%8B%9C%EC%9E%91-%ED%9A%8C%EC%9D%98-%ED%85%9C%ED%94%8C%EB%A6%BF) | [link](https://github.com/boostcampwm-2021/iOS05/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0-%ED%85%9C%ED%94%8C%EB%A6%BF) |
 
-PR -> 이슈에 기록
+PR -> 이슈에 기록  
 issue -> 이슈에 기록
