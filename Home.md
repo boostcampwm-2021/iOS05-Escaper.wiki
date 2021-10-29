@@ -36,9 +36,9 @@
 
 ### 발표 자료 (매주 금요일)
 
-| Demo (week2) | Demo (week3)     | Demo (week4)   | Demo (week5) | Demo (week6) | 네트워킹데이  |      
-|:----------:|:-------------:|:----------:|:-------------:|:----------:| :----------:|
-| [📺 Slides]()  |  [📺 Slides]() | [📺 Slides]() | [📺 Slides]() | [📺 Slides]() | [📺 Slides]() |     
+| Demo (week1)| Demo (week2) | Demo (week3)     | Demo (week4)   | Demo (week5) | Demo (week6) | 네트워킹데이  |      
+|:----------:|:----------:|:-------------:|:----------:|:-------------:|:----------:| :----------:|
+| [Slides]() | [Slides]()  |  [Slides]() | [Slides]() | [Slides]() | [Slides]() | [Slides]() | 
 
 ### 템플릿 목록
 
