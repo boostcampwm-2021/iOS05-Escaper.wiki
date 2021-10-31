@@ -11,8 +11,8 @@
 [📙 디자인](https://www.figma.com/file/gkF4SoPLgQCl1ESSFkGpfY/Escaper-Log?node-id=0%3A1)  
 [📗 기획서](../wiki/기획서)  
 [📘 백로그](https://docs.google.com/spreadsheets/d/11YSwnABcexeRGl0Hy6XW9MvLQGS7nJGCxqvaDscWevY/edit?usp=sharing)  
-[📓 디자인 패턴](https://github.com/boostcampwm-2021/iOS05/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4)
-[🎨 디자인 시스템]()
+[📓 디자인 패턴](https://github.com/boostcampwm-2021/iOS05/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4)  
+[🎨 디자인 시스템](https://github.com/boostcampwm-2021/iOS05-Escaper/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C)
 
 ### 팀내 약속 
 
