@@ -10,7 +10,7 @@
 [📗 아이디어 브레인 스토밍](../wiki/아이디어-브레인스토밍)  
 [📙 디자인](https://bit.ly/3muSSNB)  
 [📗 기획서](../wiki/기획서)  
-[📘 백로그](shorturl.at/czPW7)  
+[📘 백로그](https://shorturl.at/czPW7)  
 [📓 디자인 패턴](../wiki/디자인-패턴)  
 [🎨 디자인 시스템](../wiki/디자인-시스템)
 
