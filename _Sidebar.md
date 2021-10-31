@@ -17,7 +17,7 @@
 * [Issue](../wiki/Daily-scrum-template) 
 * [Pull Request](../wiki/PR-Template)
 * [Pull Request2](../wiki/wiki#pr-template)
-* [회고](../wiki/주간-스프린트-회고-템플릿)
+* [회고](../wiki/회고-템플릿)
 
 ### Temp
 [readme](../wiki/Readme-temporary)
