@@ -1,0 +1,3 @@
+## Collection View
+
+- [여러 셀을 처리할 때, generic하게 처리하는 법](https://ntomios.tistory.com/6)
