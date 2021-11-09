@@ -13,8 +13,8 @@
 
 ### 템플릿
 * [Sprint](../wiki/주간-스트린트-시작-회의-템플릿)
-* [Daily Scrum](../wiki/Issue-Template)
-* [Issue](../wiki/Daily-scrum-template) 
+* [Daily Scrum](../wiki/Daily-scrum-template)
+* [Issue](../wiki/Issue-Template) 
 * [Pull Request](../wiki/PR-Template)
 * [Pull Request2](../wiki/wiki#pr-template)
 * [스프린트 회고](../wiki/회고-템플릿)
