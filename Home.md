@@ -43,7 +43,7 @@
 
 | Proposal (week1)| Demo (week2) | Demo (week3)     | Demo (week4)   | Demo (week5) | Demo (week6) | 네트워킹 데이  |      
 |:----------:|:----------:|:-------------:|:----------:|:-------------:|:----------:| :----------:|
-| [Slides](../wiki/%5B1주차%5D-기획-발표자료) | [Slides](../wiki/%5B2주차%5D-데모-발표자료)  |  [Slides]() | [Slides]() | [Slides]() | [Slides]() | [Slides]() | 
+| [Slides](../wiki/%5B1주차%5D-기획-발표자료) | [Slides](../wiki/%5B2주차%5D-데모-발표자료)  |  [Slides](../wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8) | [Slides]() | [Slides]() | [Slides]() | [Slides]() | 
 
 ### 템플릿 목록
 
