@@ -1,1 +1,1 @@
-![Escaper database structure drawio](https://user-images.githubusercontent.com/37871541/141988142-8ec18019-cdcb-4ad3-8835-5422e3488c3a.png)
+![Escaper database structure](https://user-images.githubusercontent.com/37871541/141998489-624814bc-1d41-4244-a80c-4debe2c8135c.jpg)
