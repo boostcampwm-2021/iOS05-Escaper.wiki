@@ -13,7 +13,8 @@
 [📘 백로그](https://shorturl.at/czPW7)  
 [📓 디자인 패턴](../wiki/디자인-패턴)  
 [🎨 디자인 시스템](../wiki/디자인-시스템)  
-[📀 데이터 베이스 구조](../wiki/DB-Structure)
+[📀 데이터 베이스 구조](../wiki/DB-Structure)  
+[🏢 전체 아키텍쳐]()
 
 ### 팀내 약속 
 
