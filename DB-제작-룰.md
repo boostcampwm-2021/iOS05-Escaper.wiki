@@ -4,14 +4,14 @@
 
 [전국 방탈출](https://www.roomescape.co.kr/store/main.php)
 
-- 지역에 대해 정보 입력
-- [] 홍대(hongdae): 1000
-- [] 강남(gangnam): 2000
-- [] 건대(gundae): 3000
-- [] 신촌(sinchon): 4000
-- [] 대학로(daehakro): 5000
-- [] 강북(gangbuk): 6000
-- [] 신림(sinlim): 7000
+- 지역에 대해 정보 입력   
+- [ ] 홍대(hongdae): 1000
+- [ ] 강남(gangnam): 2000
+- [ ] 건대(gundae): 3000
+- [ ] 신촌(sinchon): 4000
+- [ ] 대학로(daehakro): 5000
+- [ ] 강북(gangbuk): 6000
+- [ ] 신림(sinlim): 7000
 - [x] 기타(extra): 8000
 
 
