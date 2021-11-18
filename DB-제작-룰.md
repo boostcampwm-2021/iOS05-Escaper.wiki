@@ -4,7 +4,7 @@
 
 [전국 방탈출](https://www.roomescape.co.kr/store/main.php)
 
-- 지역에 대해 정보 입력   
+지역에 대해 정보 입력   
 - [ ] 홍대(hongdae): 1000
 - [ ] 강남(gangnam): 2000
 - [ ] 건대(gundae): 3000
