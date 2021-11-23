@@ -54,6 +54,6 @@
 
 - [풀리퀘스트](../wiki/PR-Template) (이슈에 기록)
 - [이슈](../wiki/Issue-Template) (이슈에 기록)
-- [데일리 스크럼 및 회고](../wiki/daily-scrum-template)
+- [데일리 스크럼 및 회고](https://github.com/boostcampwm-2021/iOS05-Escaper/wiki/Scrum-Template)
 - [주간 스프린트 회의 시작](../wiki/주간-스트린트-시작-회의-템플릿)
 - [주간 스프린트 회고](../wiki/회고-템플릿)
