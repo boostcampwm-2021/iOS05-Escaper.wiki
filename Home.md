@@ -45,6 +45,8 @@
 ### 발표 자료 (매주 금요일)
 - [Youtube Demo 2주차](https://youtu.be/2O0uqFzLWog)
 - [Youtube Demo 3주차](https://www.youtube.com/watch?v=ZfP3PLnFdXE)
+- [Youtube Demo 4주차](https://youtu.be/tmziWklaqzk)
+- [Youtube Demo 5주차](https://youtu.be/us33t5DlQmE)
 
 | Proposal (week1)| Demo (week2) | Demo (week3)     | Demo (week4)   | Demo (week5) | Demo (week6) | 네트워킹 데이  |      
 |:----------:|:----------:|:-------------:|:----------:|:-------------:|:----------:| :----------:|
