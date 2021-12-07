@@ -2,6 +2,8 @@
 
 
 ![image](https://user-images.githubusercontent.com/37871541/139360588-a663562a-7b91-44d7-8a88-477d9e62c759.png)
+![Introduce](https://user-images.githubusercontent.com/37871541/144977476-1c3bd64c-265b-40fa-96c8-ce84ac1ecf62.jpg)
+
 
 [🙌 팀원 및 맡은 부분 소개](https://github.com/boostcampwm-2021/iOS05-Escaper/wiki/팀원-및-개발한-부분-소개)  
 [🔐 개인정보방침](https://github.com/boostcampwm-2021/iOS05-Escaper/wiki/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8)
