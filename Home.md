@@ -12,7 +12,7 @@
 [📙 프로젝트 목표](../wiki/프로젝트-목표)  
 [📗 아이디어 브레인 스토밍](../wiki/아이디어-브레인스토밍)  
 [📙 디자인](https://bit.ly/3muSSNB)  
-[ 와이어 프레임]()
+[📕 와이어 프레임](https://github.com/boostcampwm-2021/iOS05-Escaper/wiki/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84)  
 [📗 기획서](../wiki/기획서)  
 [📘 백로그](https://shorturl.at/czPW7)  
 [📓 디자인 패턴](../wiki/디자인-패턴)  
