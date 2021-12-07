@@ -32,6 +32,16 @@
 - [UI](../wiki/UI)
 - [문제 해결 로그](../wiki/문제-해결-로그)
 
+### 고민사항과 의사결정
+- [🚗 외부 라이브러리 사용에 대하여](https://wansook0316.notion.site/59afc172aa2646c6bccfeb7add127acf)
+- [🚕 스토리보드 사용에 대하여](https://wansook0316.notion.site/668f71ef576342518322ff8170eea1fb)
+- [🚙 아키텍쳐에 대한 고민](https://wansook0316.notion.site/100ea9871bf445d38030e06c85ce0ad6)
+- [🚌 디렉토리 구조](https://wansook0316.notion.site/eabfd863b5e842d99070040e3a7a224e)
+- [🚎 의존성 주입 문제](https://wansook0316.notion.site/4b20d117d6e348188cf5d682f3ef325e)
+- [🏎 데이터 순서 보장 문제](https://wansook0316.notion.site/d9de4f4851d3417db92971a956f5d6c4)
+- [🚓 이미지 캐시 구현](https://wansook0316.notion.site/647d8675b242421c991e5eaea7e0b5b0)
+- [🚑 앱스토어 배포](https://wansook0316.notion.site/c914972c932a43319ca441abbeef1ce1)
+
 ### 스프린트 회의록 (계획회의, 데일리 스크럼, 회고)
 
 | | 월요일 (계획회의) | 화요일 | 수요일 | 목요일 | 금요일 (회고) |
