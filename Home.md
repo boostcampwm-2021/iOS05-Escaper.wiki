@@ -1,7 +1,4 @@
 ![image](https://user-images.githubusercontent.com/37871541/139360994-e68305f5-ee6b-481b-974d-dda3ed5bd85c.png)
-
-
-![image](https://user-images.githubusercontent.com/37871541/139360588-a663562a-7b91-44d7-8a88-477d9e62c759.png)
 ![Introduce](https://user-images.githubusercontent.com/37871541/144977476-1c3bd64c-265b-40fa-96c8-ce84ac1ecf62.jpg)
 
 
