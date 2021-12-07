@@ -1,5 +1,4 @@
 ![image](https://user-images.githubusercontent.com/37871541/139360994-e68305f5-ee6b-481b-974d-dda3ed5bd85c.png)
-![Introduce](https://user-images.githubusercontent.com/37871541/144977476-1c3bd64c-265b-40fa-96c8-ce84ac1ecf62.jpg)
 ![Introduce2](https://user-images.githubusercontent.com/37871541/144978941-d2e5a2cc-95fb-48c1-b6ff-4d604e733365.jpg)
 
 
